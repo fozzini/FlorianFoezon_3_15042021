@@ -4,6 +4,8 @@
 
 🇫🇷 Site mobile-first qui présente les menus de quatre restaurants, avec animations CSS.
 
+<p dir="rtl">🇸🇦 موقع مصمّم للهاتف أولًا يعرض قوائم أربعة مطاعم، مع حركات CSS.</p>
+
 ## Features
 
 - Home page and four menu pages
