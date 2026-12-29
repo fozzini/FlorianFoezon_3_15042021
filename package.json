@@ -4,13 +4,11 @@
   "description": "TP3-openclassrooms-dev-front",
   "main": "index.js",
   "scripts": {
-    "sass": "sass --watch ./sass/main.scss:.public/css/style.css"
+    "sass": "sass --no-source-map sass/main.scss:sass/main.css",
+    "start": "serve ."
   },
   "author": "Florian Foezon",
   "license": "ISC",
-  "dependencies": {
-    "node-sass": "^5.0.0"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fozzini/FlorianFoezon_3_15042021.git"
@@ -18,5 +16,9 @@
   "bugs": {
     "url": "https://github.com/fozzini/FlorianFoezon_3_15042021/issues"
   },
-  "homepage": "https://github.com/fozzini/FlorianFoezon_3_15042021#readme"
+  "homepage": "https://github.com/fozzini/FlorianFoezon_3_15042021#readme",
+  "devDependencies": {
+    "sass": "^1.77.0",
+    "serve": "^14.2.0"
+  }
 }
